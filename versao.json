@@ -1,0 +1,11 @@
+{
+  "version": "0.1.0",
+  "versionCode": 1,
+  "minimumVersionCode": 1,
+  "forceUpdate": false,
+  "maintenance": false,
+  "serverHost": "",
+  "serverPort": 7777,
+  "downloadUrl": "",
+  "changelog": "Fast Royals - Alpha 0.1.0"
+}
