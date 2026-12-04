@@ -4,8 +4,8 @@
   "minimumVersionCode": 1,
   "forceUpdate": false,
   "maintenance": false,
-  "serverHost": "",
-  "serverPort": 7777,
+  "serverHost": "dismissed-rey.tun.ply.gg",
+  "serverPort": 39260,
   "downloadUrl": "",
   "changelog": "Fast Royals - Alpha 0.1.0"
 }
