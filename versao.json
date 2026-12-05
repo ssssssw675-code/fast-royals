@@ -1,23 +1,23 @@
 {
-  "version": "0.6.0",
-  "versionCode": 6,
+  "version": "0.7.0",
+  "versionCode": 7,
   "minimumVersionCode": 1,
   "forceUpdate": true,
   "maintenance": false,
   "serverHost": "dismissed-rey.tun.ply.gg",
   "serverPort": 39260,
-  "downloadUrl": "https://github.com/ssssssw675-code/fast-royals/releases/tag/v0.6.0",
-  "changelog": "Abas de Ranking e Clã\nClãs públicos ou privados (criar custa 500 moedas), com pedidos no correio do líder\nGrupo: todos precisam ficar prontos e só o líder começa\nEfeito na tela ao derrubar e eliminar\nHUD no celular: minimapa arrastável e slots de armas juntos\nMirar para a corrida; kit cura 30 HP e só funciona parado\nCofre mostra só o que é seu; roupas à venda na Loja\nUma conta joga em um aparelho por vez\nCorreção da skin que voltava ao padrão após o login",
+  "downloadUrl": "https://github.com/ssssssw675-code/fast-royals/releases/tag/v0.7.0",
+  "changelog": "Salas personalizadas X1 a X4, com senha, munição e gelo infinitos e escolha de armas\nNovo mapa de arena cheio de cobertura\nToken Royals para criar salas (Loja ou ADMIN)\nA kill vai para quem derrubou\nMochila mostra só o que você está carregando\nCorrigido: item largado (gelo, kit, arma, mira) não volta sozinho para a mochila",
   "linux": {
-    "url": "https://github.com/ssssssw675-code/fast-royals/releases/download/v0.6.0/FastRoyals-x86_64.AppImage",
-    "size": 43981304,
-    "sha256": "d6ec0f9d092c212b243fed5b6939111018eafba92a400028a9006732e70fd26f",
-    "signature": "U8N2GB3DUONbHQttDldofygOFWQLRMNLVceWdk9URz/QmUHxQTtA/G7dJiDbtSo7BxLykOX5+2cotjaLxHHlbn9R0i77WRD8uZyLkI96wwaWJhwAScnuM7P5pnO0bxHp3AfP1MnASdFWOBa8Szze0rrcFqkr7OKC4EN2Gk8OdOfUG3tXafzz+fo1m0/YBQDB9zmY9qfTBKziH1CUxv4BD7nuNzKpNxUwWiOlYPVcRGzgURc4WhKcOcL+q8vRfhbKjYXKFOq7A4+fYHYz2ClbIQMwSbSFE7r2mPE5WJGjD7q3nA5C2oSw0kbylfWNB0921hTNb9fOV916YjUOJbSbuh9Mep/jwtAYmzScoBINlC+sX0DogGNxBHTG+5iI0rGQBh58cv0Ac7di87DYcks4Htf76AJr1dpDuvuHNkCEt5zO3NP/RqwWYMmT5kShXCJRs4P+cXYxtmvpHPEAs7FzYBP1KWBLfXNh+KJrdMW0G/Mqk0Lt2DkJVYlJW3nunvOd"
+    "url": "https://github.com/ssssssw675-code/fast-royals/releases/download/v0.7.0/FastRoyals-x86_64.AppImage",
+    "size": 43989496,
+    "sha256": "69ae46efbc4fbcaeaeaee40d0fbc4423e3e2e5bdc6f9d6731e4126faecbf94f8",
+    "signature": "fsWVOFL7gujyP4m3WlzXaXuStjAcDKGAU2xwPWw9wRsxMExmcGan5YsPEq+x1ClmF5l+gLG8VlaiaxUHWZzNVHfKlZHt3ZK+iqAsI9KNe1+NZdxtLUfGDVFwEKLrdLZBa2ry6DceFCFbe5soAD7+Lv0EYDj2eqkFAboU5qEh+I6JvKYeeRznzgQjbbhm827bcydwJvN/Cxlg/mpKTrvZuds0I4O5LV8InXU0ZpouRc/QhfxHGiJkhuqv5XJW7R/OZG+oOYDrGj/ucj6V2xct6DYv8vGlZHlGQq+IGhSAw3U6ajb89oMlOLPvDM7y1PtDcDTWD3sAVQaMqRoH1PoUpeeIzqdONwFHilDtUuCqTAt542S1d5pk4bnEvOtGeygckmnk1P1Of7lr2O5uCeH3WEAPGLFpzvPCzCFyelTXAlE+CLZp+iyaMi3Dymv9tkZQZmPv3dO5qFsbW/dMtz4SU3RUlffAdHEcyZtw9I2SEhsRhr5j3KQeqiuen28lRnPb"
   },
   "android": {
-    "url": "https://github.com/ssssssw675-code/fast-royals/releases/download/v0.6.0/FastRoyals.apk",
-    "size": 64378408,
-    "sha256": "1395fcf9e80ee696fcdda8258151f1afacaa53785cb81ef3b51ebe8837978f03",
-    "signature": "fp3RWQB67Shgzvw/AwRoZvT5VAG4OMe0dXyGAQOaczVCi/a5xe0JDwVTGtW2fCsSAavpeKniFWatDfCqApcM/W2fH9bn6daMs1PoToJrhYC8khmsEg4B5Ha50ZZIoglWtojhTBmNNLCe8aRcNzk8XOj/M274s+oPwh8kWstUeGdPEuFMeHj2NakmP2gQyX+nX1IoHlsVXUYQzU1K57wR5PuXNVPnLqeHdfjscfk6S8wulEcm+Vw6Rnu7RPSu8JhvcrhhfNhWmHeATBXZY+GIYHyBHDGjJ3+8+cSDNv6zzJ1A/HkebDxk+40ZbugXiH9Dl6j+PWu9lBNUff44CS2/CLgiDt6YlZJf6K2YLTGYBzzxVE3u2SLueY5zWzelnLmt39hOIFrsL/Z3IXla9nOoYi8uTDNhd0Fdwq/w2p3f7IkIWXURh9GayI14NJkwEfvA/TQeYBMrrugvm3EqWnnNZiYM81g+NfAihGC84HutRVekAGud9pP+rxhzL6KpdTag"
+    "url": "https://github.com/ssssssw675-code/fast-royals/releases/download/v0.7.0/FastRoyals.apk",
+    "size": 64451648,
+    "sha256": "d7f02cdb612134091ceb592f74ad2f5fd0f10765e0e0f66ed0d43c6a60cf2487",
+    "signature": "dMy/l+zbCrnVA8Fp8nX7fshOr7bq7as0lN5kmR/a055BIsersxrbvqWpX2HAE755j1susnpVZ4oYnDNQWZG1it6UO5j4Ga6yEgiQ3nCWBhXZp2ZHuQD5Bqlo5wyblAf2s+ObmVT16pl1r1q3mU6CLz9MInC1ur76a2QizZtIL5h043g/MR+L+LO1BLh7zSFMAINdLMCGPZt95NiWI6H4o8yk+X2Zj4B/KsSNfGS3+J4hzmP3y+AkC7vohCLf3s5VniCaljATgfkJTd94RLeHmYCC/T+fNiiuF8UF8G+13VTs190V9xlsh5E0saq4IbQe2mHk190/QtQsr+M9eYgcMbrEbpV6YRVSlSlo/W5oAti+zdgxXBY6Yk62UEebaktQqMwT10Y4EVCFAz1hiLkQQPNhn3B5Z88RKpsAikzUSLINMtfKE/IhUNgGJ/qghhhm9+uftUE2bdx6vJpKEDEQtktBEw+vSdqiGyORF2oQXtthq4yKh3BLd+Mjz13OkQxE"
   }
 }
