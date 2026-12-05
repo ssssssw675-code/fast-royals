@@ -1,23 +1,28 @@
+vitor@vitor-750XGK:~/Documentos/Fast Royals$ xdg-open "$HOME/Documentos/Fast Royals/Publicar/v0.5.0"
+vitor@vitor-750XGK:~/Documentos/Fast Royals$ cat "$HOME/Documentos/Fast Royals/Publicar/versao.json"
 {
-  "version": "0.4.0",
-  "versionCode": 4,
+  "version": "0.5.0",
+  "versionCode": 5,
   "minimumVersionCode": 1,
   "forceUpdate": true,
   "maintenance": false,
   "serverHost": "dismissed-rey.tun.ply.gg",
   "serverPort": 39260,
-  "downloadUrl": "https://github.com/ssssssw675-code/fast-royals/releases/tag/v0.4.0",
-  "changelog": "Versão para Android\nA mochila agora tem limite de espaço\nA próxima zona segura aparece só nos mapas",
+  "downloadUrl": "https://github.com/ssssssw675-code/fast-royals/releases/tag/v0.5.0",
+  "changelog": "Login com Google no Android: a mesma conta do PC, com moedas, KG, itens, patente e amigos\nAo sair da conta Google, o progresso dela não passa mais para o convidado\nNovo ícone do jogo no Android",
   "linux": {
-    "url": "https://github.com/ssssssw675-code/fast-royals/releases/download/v0.4.0/FastRoyals-x86_64.AppImage",
-    "size": 43964920,
-    "sha256": "957a8922e2f27dd30e2a955e46678bc6f1f86b39a5cd1a6442ba1417be752a9d",
-    "signature": "dGU4tR7WeLzebxV41NVrZO+jwaB86wyvrLcx83qO9qi9dIhXeFtV9Zo7Akk64aqnD5mtuBex7BhzWt8y3kI4NyHH/Kqxll4JnOwOGHKX5zLeHrcYOrE7cYNuZtQx7ZRFqum4h75yecDvltB2zv5AG2tu4HUFVbjq9mLS4KaaXcpEHdYZ6Y1/cGn/AtIcyvDSE1dWCT51dkBI3ezs55HQ7kD3R6+i4Uk/ecsz/avD4V9cHqZ8Ko9bBr8dfXVfbS5+NaJf9lAA2LdysnOlZvOb5foHvdSUhtPdH2ScAUS0JgbVhAGKV4F/fpDcOzUszEti7lZP+ebrcgVf0BI+FjbAYWvuDgGwYPjT9WN8z31c/I/Btuo0AEMPIDorj1e+QhghrWj+DmKiyBNeC2+K9uReXnKAw4AK+iG4EkIhHGLWO4N08Vm0oKE87UftTY2LWC/RtKw1eaP2Cr+RcYYmFdwpBJgTsEigCxY12Wer9EuqnvnS0kGFLzP6ea1cS2kykqzR"
+    "url": "https://github.com/ssssssw675-code/fast-royals/releases/download/v0.5.0/FastRoyals-x86_64.AppImage",
+    "size": 43969016,
+    "sha256": "773d0b34731739e7045db79ab6e8b74c3df09921888200cc893cc164892b6ea0",
+    "signature": "aVyiOWZDBYTHV+jVEH8mmYPmKDlAqG4ji/libZ2F6pgv/ftA0jK87hZzqz7C0j7+LYf48BnakKH9EUDSLuphgIQTu3AwoQ4Un1lJc03HzokDz7OhB9eSVtbkqRvtM6YPWyDYzUId6ZvS7nCh5k+voNBSB1gH3o5QOml0Egi1ZVDXHhpzmVKQOaFurqL4+Q9hUpbfdDPoOkv3Vt6nG2hF1t/doqwSFKW9BctHvISjJeR8zkhqinbj9VWZPkF10O1KyQrOKbdbMjBpsklpl9GTSjJzbrhq8dfpdYWlsXhNanjC6ZeJdcYZ15grkmEWhgFGDJ1OsNhm9d0B3bfo5jwk4oDz+ERjKUOyyfbA3VLCcHVk4KC7QJOBM+5RMdD2htRXmGchmBkyZVTbqCuIB9gFTDp8qG0+2hZcVMkBb/isaeUzA7MhPZDs7MiD6dMDXb+puJhQH01dpLsvupFf40tWwWF3lRbAyeF4bO25Ji9e0nsG4mkMZqmE6Gk/NYvelEhX"
   },
   "android": {
-    "url": "https://github.com/ssssssw675-code/fast-royals/releases/download/v0.4.0/FastRoyals.apk",
-    "size": 63212262,
-    "sha256": "38b2724660bb41728fe25740d75e2ec51767e69c94037d70df949eb171d92397",
-    "signature": "Q97+AXDXttybuc+bGJQCJwyXuEHFY7TZ28h8PVNaoqMIpp+jKq6dcCJffNrXMMADAhLgvU+EBbk9H797MJo5ITZn7FM3Fq3Fo9WbR6zoIlb/oyWPMSRyWu8BseSml1OfqbHBDtuccZeO+iA9bnJUxQBJ0i4hqhWT6Y7jay0+sW0k2Hs9teUkyNR5yRtjkxKwJEN34kJSJSYI0VdMqzibRz5ufl29eJOzIdY8W+CMB3koZWQXQ4WSxtAB3KJpO75MxecieSX1sHqTgIHJpaT0ABPOHlTQ6frbAv+OOFrNQyeUuBYlvWsv22BImPmTF6gNwAIVJCP9OZdox7ZvXykP9RpWb6ecYMLxLCB10MefaC6H5T0mW75IxFnGH206H8x7ErDgMYCfNThVc/l5D/1aiKDAmC1Xz9MN+f8xXsJDFf/oOcdxrvoxA9xYAgvgyGDBjuJud+hDGLIMRThTAJbESioTT/4LwQMTkJ3rrfPXwnrKSh9fzLCfLqbaMGF9B0NY"
+    "url": "https://github.com/ssssssw675-code/fast-royals/releases/download/v0.5.0/FastRoyals.apk",
+    "size": 64303712,
+    "sha256": "838b2e313b12ee4524890815a9f062a90da101f1586547a9ae1053eef00f46be",
+    "signature": "fgE+Bh5kMtRcCW1u9n0oNTERuf2+FpMFscg2ezr0eXW0lKMicLQ6q/kGQq+sfSWUgcaXsjeGocvosnKHu+K5Olb4BkJdBVZ16F+3c0fkNa0cZq4wJMZZQtiU8LdUpADO5vguFY+pL0MvVGjAlYVkAaYb1Kfyrgh4cB6VBMv55rdr7D4JWH6cjPqw4l5Jkpfb33w4GusMyFM5XNMbTIL3MtlpOsA61m//eoQM2MEeY6yLvohydfcTI8q196Nq6uJ23jhdUBmlHj05igsmat/xSnaDDmtsJIRAuAJyeN/J6Rp3dPnrJqiloFRFVGv7CnpD+xYflr299HFT1fBx7dDXBT5iOaqVohAUOHmmR1NpkFRqvO/WhhJEhRtgrX5fue1tSJntvtF/cxLcAd575hwugn9cZv/OAjGxUVug0ZJIF9stlf7MpSHO75SXBtiS6H9lx1jtoA0NsbhurwRsstMQg3TsuftA1qppBqTRIXU4LwM9C1vxldZ6QYR3O5Gklsa2"
   }
-}
+vitor@vitor-750XGK:~/Documentos/Fast Royals$ wl-copy "$((
+cat "$HOME/Documentos/Fast Royals/Publicar/versao.json"
+)"
+vitor@vitor-750XGK:~/Documentos/Fast Royals$ 
