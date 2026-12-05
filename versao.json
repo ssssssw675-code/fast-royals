@@ -1,17 +1,23 @@
 {
-  "version": "0.3.0",
-  "versionCode": 3,
+  "version": "0.4.0",
+  "versionCode": 4,
   "minimumVersionCode": 1,
   "forceUpdate": true,
   "maintenance": false,
   "serverHost": "dismissed-rey.tun.ply.gg",
   "serverPort": 39260,
-  "downloadUrl": "https://github.com/ssssssw675-code/fast-royals/releases/tag/v0.3.0",
-  "changelog": "Mire e atire: o rastro agora sai do cano da arma\nAssistência nos socos\nSeu grupo aparece no lobby e o líder escolhe o modo\nPersonalize as teclas em Configurações\nRoupas exclusivas podem chegar pelo correio",
+  "downloadUrl": "https://github.com/ssssssw675-code/fast-royals/releases/tag/v0.4.0",
+  "changelog": "Versão para Android\nA mochila agora tem limite de espaço\nA próxima zona segura aparece só nos mapas",
   "linux": {
-    "url": "https://github.com/ssssssw675-code/fast-royals/releases/download/v0.3.0/FastRoyals-x86_64.AppImage",
+    "url": "https://github.com/ssssssw675-code/fast-royals/releases/download/v0.4.0/FastRoyals-x86_64.AppImage",
     "size": 43964920,
-    "sha256": "5ed2e802f378d11e215500abe68a2d0b037d849bbe72cbc9d037687dfb5bd2fd",
-    "signature": "gqvT1Y+fFbReuy5kURtQF3Db30GTFdYQGavdDtbMFBAsKO3q9P+UHkGKR4kFrz2UE17tCsAMNf7irvKItBNB1/kw81FLV0Ag9GuyM17gSOeVQum04siTSWd6NFBoBw7DCRBMH0TToEzQC99wK6e3xZgr4/Dx664TPZIbep4ft6wcZ3uZmz92KVUGlfDnw8UgaSL4WGiveW82fluQCUY5K8gwfRRrwI940G9ux4h73fcBoXRJKJiDFXpZU9M7glHoj0FeL11hntO8VbeEQ8t6xu2KhVFlMwnh4/Kcnn5HM9BPzWj6t+Tc+C2379QOcoD6AeMGqJRbIf7QzZ+NEll6hs9pydXTAATNoXQBOYuIjrnwIaDIlrxHwRCSw163QLgh185dVHCXtzc1L2Ccn6IYms5LaGdxLg3EMIKIoEOpLdwCW4Zo57ZPeucEn5rZiKVUO/cANAmocF1cYme328x+wCnHYX9RjND9IynS+VJueMcvkgHYEsBLMROEv7+mfugM"
+    "sha256": "957a8922e2f27dd30e2a955e46678bc6f1f86b39a5cd1a6442ba1417be752a9d",
+    "signature": "dGU4tR7WeLzebxV41NVrZO+jwaB86wyvrLcx83qO9qi9dIhXeFtV9Zo7Akk64aqnD5mtuBex7BhzWt8y3kI4NyHH/Kqxll4JnOwOGHKX5zLeHrcYOrE7cYNuZtQx7ZRFqum4h75yecDvltB2zv5AG2tu4HUFVbjq9mLS4KaaXcpEHdYZ6Y1/cGn/AtIcyvDSE1dWCT51dkBI3ezs55HQ7kD3R6+i4Uk/ecsz/avD4V9cHqZ8Ko9bBr8dfXVfbS5+NaJf9lAA2LdysnOlZvOb5foHvdSUhtPdH2ScAUS0JgbVhAGKV4F/fpDcOzUszEti7lZP+ebrcgVf0BI+FjbAYWvuDgGwYPjT9WN8z31c/I/Btuo0AEMPIDorj1e+QhghrWj+DmKiyBNeC2+K9uReXnKAw4AK+iG4EkIhHGLWO4N08Vm0oKE87UftTY2LWC/RtKw1eaP2Cr+RcYYmFdwpBJgTsEigCxY12Wer9EuqnvnS0kGFLzP6ea1cS2kykqzR"
+  },
+  "android": {
+    "url": "https://github.com/ssssssw675-code/fast-royals/releases/download/v0.4.0/FastRoyals.apk",
+    "size": 63212262,
+    "sha256": "38b2724660bb41728fe25740d75e2ec51767e69c94037d70df949eb171d92397",
+    "signature": "Q97+AXDXttybuc+bGJQCJwyXuEHFY7TZ28h8PVNaoqMIpp+jKq6dcCJffNrXMMADAhLgvU+EBbk9H797MJo5ITZn7FM3Fq3Fo9WbR6zoIlb/oyWPMSRyWu8BseSml1OfqbHBDtuccZeO+iA9bnJUxQBJ0i4hqhWT6Y7jay0+sW0k2Hs9teUkyNR5yRtjkxKwJEN34kJSJSYI0VdMqzibRz5ufl29eJOzIdY8W+CMB3koZWQXQ4WSxtAB3KJpO75MxecieSX1sHqTgIHJpaT0ABPOHlTQ6frbAv+OOFrNQyeUuBYlvWsv22BImPmTF6gNwAIVJCP9OZdox7ZvXykP9RpWb6ecYMLxLCB10MefaC6H5T0mW75IxFnGH206H8x7ErDgMYCfNThVc/l5D/1aiKDAmC1Xz9MN+f8xXsJDFf/oOcdxrvoxA9xYAgvgyGDBjuJud+hDGLIMRThTAJbESioTT/4LwQMTkJ3rrfPXwnrKSh9fzLCfLqbaMGF9B0NY"
   }
 }
