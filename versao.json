@@ -1,23 +1,23 @@
 {
-  "version": "0.5.0",
-  "versionCode": 5,
+  "version": "0.6.0",
+  "versionCode": 6,
   "minimumVersionCode": 1,
   "forceUpdate": true,
   "maintenance": false,
   "serverHost": "dismissed-rey.tun.ply.gg",
   "serverPort": 39260,
-  "downloadUrl": "https://github.com/ssssssw675-code/fast-royals/releases/tag/v0.5.0",
-  "changelog": "Login com Google no Android: a mesma conta do PC, com moedas, KG, itens, patente e amigos\nAo sair da conta Google, o progresso dela não passa mais para o convidado\nNovo ícone do jogo no Android",
+  "downloadUrl": "https://github.com/ssssssw675-code/fast-royals/releases/tag/v0.6.0",
+  "changelog": "Abas de Ranking e Clã\nClãs públicos ou privados (criar custa 500 moedas), com pedidos no correio do líder\nGrupo: todos precisam ficar prontos e só o líder começa\nEfeito na tela ao derrubar e eliminar\nHUD no celular: minimapa arrastável e slots de armas juntos\nMirar para a corrida; kit cura 30 HP e só funciona parado\nCofre mostra só o que é seu; roupas à venda na Loja\nUma conta joga em um aparelho por vez\nCorreção da skin que voltava ao padrão após o login",
   "linux": {
-    "url": "https://github.com/ssssssw675-code/fast-royals/releases/download/v0.5.0/FastRoyals-x86_64.AppImage",
-    "size": 43969016,
-    "sha256": "773d0b34731739e7045db79ab6e8b74c3df09921888200cc893cc164892b6ea0",
-    "signature": "aVyiOWZDBYTHV+jVEH8mmYPmKDlAqG4ji/libZ2F6pgv/ftA0jK87hZzqz7C0j7+LYf48BnakKH9EUDSLuphgIQTu3AwoQ4Un1lJc03HzokDz7OhB9eSVtbkqRvtM6YPWyDYzUId6ZvS7nCh5k+voNBSB1gH3o5QOml0Egi1ZVDXHhpzmVKQOaFurqL4+Q9hUpbfdDPoOkv3Vt6nG2hF1t/doqwSFKW9BctHvISjJeR8zkhqinbj9VWZPkF10O1KyQrOKbdbMjBpsklpl9GTSjJzbrhq8dfpdYWlsXhNanjC6ZeJdcYZ15grkmEWhgFGDJ1OsNhm9d0B3bfo5jwk4oDz+ERjKUOyyfbA3VLCcHVk4KC7QJOBM+5RMdD2htRXmGchmBkyZVTbqCuIB9gFTDp8qG0+2hZcVMkBb/isaeUzA7MhPZDs7MiD6dMDXb+puJhQH01dpLsvupFf40tWwWF3lRbAyeF4bO25Ji9e0nsG4mkMZqmE6Gk/NYvelEhX"
+    "url": "https://github.com/ssssssw675-code/fast-royals/releases/download/v0.6.0/FastRoyals-x86_64.AppImage",
+    "size": 43981304,
+    "sha256": "d6ec0f9d092c212b243fed5b6939111018eafba92a400028a9006732e70fd26f",
+    "signature": "U8N2GB3DUONbHQttDldofygOFWQLRMNLVceWdk9URz/QmUHxQTtA/G7dJiDbtSo7BxLykOX5+2cotjaLxHHlbn9R0i77WRD8uZyLkI96wwaWJhwAScnuM7P5pnO0bxHp3AfP1MnASdFWOBa8Szze0rrcFqkr7OKC4EN2Gk8OdOfUG3tXafzz+fo1m0/YBQDB9zmY9qfTBKziH1CUxv4BD7nuNzKpNxUwWiOlYPVcRGzgURc4WhKcOcL+q8vRfhbKjYXKFOq7A4+fYHYz2ClbIQMwSbSFE7r2mPE5WJGjD7q3nA5C2oSw0kbylfWNB0921hTNb9fOV916YjUOJbSbuh9Mep/jwtAYmzScoBINlC+sX0DogGNxBHTG+5iI0rGQBh58cv0Ac7di87DYcks4Htf76AJr1dpDuvuHNkCEt5zO3NP/RqwWYMmT5kShXCJRs4P+cXYxtmvpHPEAs7FzYBP1KWBLfXNh+KJrdMW0G/Mqk0Lt2DkJVYlJW3nunvOd"
   },
   "android": {
-    "url": "https://github.com/ssssssw675-code/fast-royals/releases/download/v0.5.0/FastRoyals.apk",
-    "size": 64303712,
-    "sha256": "838b2e313b12ee4524890815a9f062a90da101f1586547a9ae1053eef00f46be",
-    "signature": "fgE+Bh5kMtRcCW1u9n0oNTERuf2+FpMFscg2ezr0eXW0lKMicLQ6q/kGQq+sfSWUgcaXsjeGocvosnKHu+K5Olb4BkJdBVZ16F+3c0fkNa0cZq4wJMZZQtiU8LdUpADO5vguFY+pL0MvVGjAlYVkAaYb1Kfyrgh4cB6VBMv55rdr7D4JWH6cjPqw4l5Jkpfb33w4GusMyFM5XNMbTIL3MtlpOsA61m//eoQM2MEeY6yLvohydfcTI8q196Nq6uJ23jhdUBmlHj05igsmat/xSnaDDmtsJIRAuAJyeN/J6Rp3dPnrJqiloFRFVGv7CnpD+xYflr299HFT1fBx7dDXBT5iOaqVohAUOHmmR1NpkFRqvO/WhhJEhRtgrX5fue1tSJntvtF/cxLcAd575hwugn9cZv/OAjGxUVug0ZJIF9stlf7MpSHO75SXBtiS6H9lx1jtoA0NsbhurwRsstMQg3TsuftA1qppBqTRIXU4LwM9C1vxldZ6QYR3O5Gklsa2"
+    "url": "https://github.com/ssssssw675-code/fast-royals/releases/download/v0.6.0/FastRoyals.apk",
+    "size": 64378408,
+    "sha256": "1395fcf9e80ee696fcdda8258151f1afacaa53785cb81ef3b51ebe8837978f03",
+    "signature": "fp3RWQB67Shgzvw/AwRoZvT5VAG4OMe0dXyGAQOaczVCi/a5xe0JDwVTGtW2fCsSAavpeKniFWatDfCqApcM/W2fH9bn6daMs1PoToJrhYC8khmsEg4B5Ha50ZZIoglWtojhTBmNNLCe8aRcNzk8XOj/M274s+oPwh8kWstUeGdPEuFMeHj2NakmP2gQyX+nX1IoHlsVXUYQzU1K57wR5PuXNVPnLqeHdfjscfk6S8wulEcm+Vw6Rnu7RPSu8JhvcrhhfNhWmHeATBXZY+GIYHyBHDGjJ3+8+cSDNv6zzJ1A/HkebDxk+40ZbugXiH9Dl6j+PWu9lBNUff44CS2/CLgiDt6YlZJf6K2YLTGYBzzxVE3u2SLueY5zWzelnLmt39hOIFrsL/Z3IXla9nOoYi8uTDNhd0Fdwq/w2p3f7IkIWXURh9GayI14NJkwEfvA/TQeYBMrrugvm3EqWnnNZiYM81g+NfAihGC84HutRVekAGud9pP+rxhzL6KpdTag"
   }
 }
