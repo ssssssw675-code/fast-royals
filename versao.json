@@ -1,17 +1,17 @@
 {
-  "version": "0.2.0",
-  "versionCode": 2,
+  "version": "0.3.0",
+  "versionCode": 3,
   "minimumVersionCode": 1,
   "forceUpdate": true,
   "maintenance": false,
   "serverHost": "dismissed-rey.tun.ply.gg",
   "serverPort": 39260,
-  "downloadUrl": "https://github.com/ssssssw675-code/fast-royals/releases/tag/v0.2.0",
-  "changelog": "FAST VICTORY: nova tela de fim de partida\nModo ranqueado ate Safira, com a skin Rei Royal\nCofre de roupas: camisas, calcas, shorts, sapatos, mascaras e capacetes\nDerrubado e socorro em equipe\nCorreio, verificado e banner\nMoedas, KG e patente salvos no servidor\nConexao criptografada\nObjetos dentro das casas corrigidos",
+  "downloadUrl": "https://github.com/ssssssw675-code/fast-royals/releases/tag/v0.3.0",
+  "changelog": "Mire e atire: o rastro agora sai do cano da arma\nAssistência nos socos\nSeu grupo aparece no lobby e o líder escolhe o modo\nPersonalize as teclas em Configurações\nRoupas exclusivas podem chegar pelo correio",
   "linux": {
-    "url": "https://github.com/ssssssw675-code/fast-royals/releases/download/v0.2.0/FastRoyals-x86_64.AppImage",
-    "size": 43960824,
-    "sha256": "7a57c16cef02e57050d789a3fa6abbe9457ff4ddfa8653c833fa917d413f4496",
-    "signature": "RlO6KuLl9etbpJnriJ04sCvNOxyNYlKDbqtXCqxISX3nIx+KUXB98cQXc4rmgnhQUlGk1mSveV6Sfu6pNB0lZZrtyy21W63kIl/ytA8t7VZ7CnY+C8/qGE7KEJRZHja8Y/8cicSvaSSk7CbiO7+D5EgO5PtOUMrq7VQ80y9aFpysa5UydXqdQVATDv7k/bRUq5jkKZxaRa6okv1VJlLTzI5RJI8dXnyCFf45/q4u3lr6usf5n6ZsqX04QXVQdakonuiXNAQdGx6oSk7mnFPHK8btq9OgoFErB1crb05DzoJb+WWmyhMx/zkBZNDCDBtV8L76dBYQta+BObLPxbpu+bxOVw+2qLKXZSvwSGKuloowVMwOAtEFmzfAdnR9l6TfuNd8JrKTDhoih5GAYlD0v5TG+TEs7U9+Si7wdx8OLCS/2Gf5AKiwrvV+KcHiOO9MC1zjAdUUAu/DlZP+9ahFvk167y8iE9bx7wWcbOV5AK8CmOK6Rw+pDGjM1FNGJYsm"
+    "url": "https://github.com/ssssssw675-code/fast-royals/releases/download/v0.3.0/FastRoyals-x86_64.AppImage",
+    "size": 43964920,
+    "sha256": "5ed2e802f378d11e215500abe68a2d0b037d849bbe72cbc9d037687dfb5bd2fd",
+    "signature": "gqvT1Y+fFbReuy5kURtQF3Db30GTFdYQGavdDtbMFBAsKO3q9P+UHkGKR4kFrz2UE17tCsAMNf7irvKItBNB1/kw81FLV0Ag9GuyM17gSOeVQum04siTSWd6NFBoBw7DCRBMH0TToEzQC99wK6e3xZgr4/Dx664TPZIbep4ft6wcZ3uZmz92KVUGlfDnw8UgaSL4WGiveW82fluQCUY5K8gwfRRrwI940G9ux4h73fcBoXRJKJiDFXpZU9M7glHoj0FeL11hntO8VbeEQ8t6xu2KhVFlMwnh4/Kcnn5HM9BPzWj6t+Tc+C2379QOcoD6AeMGqJRbIf7QzZ+NEll6hs9pydXTAATNoXQBOYuIjrnwIaDIlrxHwRCSw163QLgh185dVHCXtzc1L2Ccn6IYms5LaGdxLg3EMIKIoEOpLdwCW4Zo57ZPeucEn5rZiKVUO/cANAmocF1cYme328x+wCnHYX9RjND9IynS+VJueMcvkgHYEsBLMROEv7+mfugM"
   }
 }
