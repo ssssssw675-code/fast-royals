@@ -1,5 +1,3 @@
-vitor@vitor-750XGK:~/Documentos/Fast Royals$ xdg-open "$HOME/Documentos/Fast Royals/Publicar/v0.5.0"
-vitor@vitor-750XGK:~/Documentos/Fast Royals$ cat "$HOME/Documentos/Fast Royals/Publicar/versao.json"
 {
   "version": "0.5.0",
   "versionCode": 5,
@@ -22,7 +20,4 @@ vitor@vitor-750XGK:~/Documentos/Fast Royals$ cat "$HOME/Documentos/Fast Royals/P
     "sha256": "838b2e313b12ee4524890815a9f062a90da101f1586547a9ae1053eef00f46be",
     "signature": "fgE+Bh5kMtRcCW1u9n0oNTERuf2+FpMFscg2ezr0eXW0lKMicLQ6q/kGQq+sfSWUgcaXsjeGocvosnKHu+K5Olb4BkJdBVZ16F+3c0fkNa0cZq4wJMZZQtiU8LdUpADO5vguFY+pL0MvVGjAlYVkAaYb1Kfyrgh4cB6VBMv55rdr7D4JWH6cjPqw4l5Jkpfb33w4GusMyFM5XNMbTIL3MtlpOsA61m//eoQM2MEeY6yLvohydfcTI8q196Nq6uJ23jhdUBmlHj05igsmat/xSnaDDmtsJIRAuAJyeN/J6Rp3dPnrJqiloFRFVGv7CnpD+xYflr299HFT1fBx7dDXBT5iOaqVohAUOHmmR1NpkFRqvO/WhhJEhRtgrX5fue1tSJntvtF/cxLcAd575hwugn9cZv/OAjGxUVug0ZJIF9stlf7MpSHO75SXBtiS6H9lx1jtoA0NsbhurwRsstMQg3TsuftA1qppBqTRIXU4LwM9C1vxldZ6QYR3O5Gklsa2"
   }
-vitor@vitor-750XGK:~/Documentos/Fast Royals$ wl-copy "$((
-cat "$HOME/Documentos/Fast Royals/Publicar/versao.json"
-)"
-vitor@vitor-750XGK:~/Documentos/Fast Royals$ 
+}
