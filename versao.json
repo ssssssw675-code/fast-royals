@@ -1,23 +1,23 @@
 {
-  "version": "0.8.0",
-  "versionCode": 8,
+  "version": "0.9.0",
+  "versionCode": 9,
   "minimumVersionCode": 1,
   "forceUpdate": true,
   "maintenance": false,
   "serverHost": "dismissed-rey.tun.ply.gg",
   "serverPort": 39260,
-  "downloadUrl": "https://github.com/ssssssw675-code/fast-royals/releases/tag/v0.8.0",
-  "changelog": "Salas personalizadas com 1, 3, 5 ou 7 rodadas e placar\nDepois de eliminado, você assiste só os companheiros do seu time",
+  "downloadUrl": "https://github.com/ssssssw675-code/fast-royals/releases/tag/v0.9.0",
+  "changelog": "Novo modo CS 4x4 com patente em K e loja\nHolograma do gelo e gelo mais alto\nEventos e Missões em abas separadas\nConfigurações novas (Esc no PC)",
   "linux": {
-    "url": "https://github.com/ssssssw675-code/fast-royals/releases/download/v0.8.0/FastRoyals-x86_64.AppImage",
-    "size": 43989496,
-    "sha256": "8dc09a733e80998d35925f0c843780ec575e3bb1e8a5d04365085c629378a805",
-    "signature": "XGrUQ0F8OUkxymBCdx19UJLqXShQNqpwnmsJE9Mr0Y1+pzNEH7AcgVt7GC5vLOmhIdZ494Ob4EfpRwC4mzE+pdf+sr63+WJbrrZrAnwzNesZruZl7zQFhb8UaLeJSBWv1qJXYExDVIMI22mqtxXJ2+plSGoarVQ7MO6SdL2i3J2iXKKYPc6FTDFaTqpEh3lSa++MCVjDZQ7Wm/M/f2n+LbMc/31vn2QO6iCsx57fqYouvv/pssG405aI+iElWZbbllpXKD/fA2icR8Q4OnXXzdcTrTSqnerb58BlufAy7uB+AZ0MwdiaZdx+AJxQfZ+FJW7UCHGI0jz8RW9Ch6NkSinI5CHeNBjGJycZWTTkpcyKTK6FUzyKU/e1VhOUh5UjDJ/T9ya1LTs9o2wllI/eleFCICsWbvUg2rMbSX4DM7Ob7pJo27RMiX4HqiMQfSN6MIKA9TFFW/97Pm9ed69WIoRuxedkzEswU6zpBbKLFeQSIUyiXqdB/lewQYe/m+Gw"
+    "url": "https://github.com/ssssssw675-code/fast-royals/releases/download/v0.9.0/FastRoyals-x86_64.AppImage",
+    "size": 44001784,
+    "sha256": "ac612e6eda104a3c5344674755282d8dbe238ff0cb95ad0267db3e2978accd50",
+    "signature": "BaDpOqaj5TS2useU2mt9krYKXhepP+rx9gedgJWcaGPuv3dIdSqP25PxcHpMw4cgCBZINrXeUYrElN0dtpF9qA7yI2XzW4JCfXw+Tgvo2h2fDhP9wAAjrSheUbCXcaKkKve7/kNY7jXkoK2ZpuZG+2+3bwLakQ0Vh0APEznbJyT2zTJh8+rd87DLRl6tDXiHa6B9WG5JTdRvhc+W1UTY67KYE+LXPJcuIp+XJsJ+gOXzCh3BRFDyl4xgBgt+i7obXvYnjsvjjrSjqIC5nhXy/WH1Zf35R+Qov2LEeVNZxRvaFXfMEo+c5wLHG57P8/doyg+y4ojPPFuubXCYZJDazNx8Xnz68rKHLB3kiX1EEtSCODycMBZArcFsd+hSxSjaA0l57A6Z/BqhA7/mGlPlEOfA1jWPOEtxRSX3WhAWRtTrv9vHEL91qQwgxZ599pbpq+9pL6GVtlBmhTDT1A8LZVVfjLfmIOK/FIK/QWC6hkHN+PJ4WZEnHRjTonSUskap"
   },
   "android": {
-    "url": "https://github.com/ssssssw675-code/fast-royals/releases/download/v0.8.0/FastRoyals.apk",
-    "size": 64452600,
-    "sha256": "c9b8d7ce63fdb8a918b0dc150e9f6719dd6cfc5e2247d09b0955d8d7c5c9c1e0",
-    "signature": "opkyIiRQEgt3UPvHalCJnchFmAOoujBIG+KTOcBQMpxzrzDdD5+3XGvgeeLX1zTOvqKUZ6lX72FWmngdZ3nWmsCPBA7N8i1YSch4FR3dC8e3R9CTtEUeSCCOYYA6qp4/wNe2dC4DdXwPmQwsUqD/IYexGLEn4g9/cZez2o4XGSGz3nsee3lTHRn1yIsv70JiB/zuydC7sFzDHyaIhlA7aPkuJI4W+XLJi7Bmtog9sM5tSLeRKAIQOgg5dmzZQLXQSh5W9fWoTI+RbRFrF4YwB7iru/Da6ZHFjS484jgXI9cmHnAhcWy1Vkw0sXFGTMQwrFMuPaWDXSV3rfM2URxOFz2qjs4vEkmqIrCOfFfVSGRcH4uXgfrq9Ipvqe8c6N4Tqj/0/Zr6cTX/vOdmbHiNYtlQNoD479wvBw2x4mQp6o3opGiHwRIUVcSU13dKBaNMSLXE8Oyvfavv6juNh9Opb1X3dxsGsU2yqTGWDjaG0707NVl3jpM2N001NJxFx7zB"
+    "url": "https://github.com/ssssssw675-code/fast-royals/releases/download/v0.9.0/FastRoyals.apk",
+    "size": 64567876,
+    "sha256": "78d43197dc3181bda1bf3339928084888b68feda20e779d6c3b375e9f2e6e724",
+    "signature": "Pc26vprKDkkRquJlw0UY1xYtXYMHIt9h7pWkr/WDzy5Fg9dwaUzgqtKWkgkidh24e+U6JCNEYUJ3YbVBfeaU+kuKE3kYEhKnyYBgYIVaOep4lkXBYn26aMGZ4K44r3MarkxuM3vibO0xU8ZBW2xhOcyViO4UH9VdFzbIaWE8AE3tBqv3k3ThGgcKz3FcWotijplFjjMPQgnn0acyfTfPfTsioz+eOeMEM1jw7SZYsS6lC9MUzB/g3zbzpBde8mrEbWE8h3G4E/qIyNPpCi4ShdvlvzuXwLWjcei09MD71y1LESjCibK75VXyrw4nCiarhTv3cmNJTrec13h7B6Rfdq1ZbvIFbDYxOZ9ffmosqYsW/4mBUzf9Vi9Ykyr6jT9dPqYpGMAErcPWWmGf/HR9AcTnWIUOZXE+xrEg9I/bmytJPVxr4R2utY1wlIiA9AWIEsGCcYSTFx8GeJmwUtMdoviUKIyxF9JUNm1pAMzWFYMcoe5b3eTWF6tM1YgG4l2Y"
   }
 }
