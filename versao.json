@@ -1,23 +1,23 @@
 {
-  "version": "0.14.0",
-  "versionCode": 14,
+  "version": "0.15.0",
+  "versionCode": 15,
   "minimumVersionCode": 1,
   "forceUpdate": true,
   "maintenance": false,
   "serverHost": "dismissed-rey.tun.ply.gg",
   "serverPort": 39260,
-  "downloadUrl": "https://github.com/ssssssw675-code/fast-royals/releases/tag/v0.14.0",
-  "changelog": "Jipes no Battle Royale: 5 por partida, para a equipe toda\n6 mapas novos no Royal Clash, sorteados a cada partida\nMarque inimigos, itens e lugares para a sua equipe\nTela de MVP com o placar no fim do Royal Clash\nPing na tela durante a partida\nAnimação de corrida melhorada",
+  "downloadUrl": "https://github.com/ssssssw675-code/fast-royals/releases/tag/v0.15.0",
+  "changelog": "Granada de explosão (tecla G) e granada de gelo nova\nJipe atravessa rios e lagoas; atropelado sai voando\nCorreio maior: veja o item antes de resgatar\nTela de fim de partida, placar e controles novos\nCorrida com braços melhores; deitar e levantar levam tempo\nEstradas lisas e jipe menos resistente\nBots fogem de jipes; ranqueada com mais risco nas patentes altas",
   "linux": {
-    "url": "https://github.com/ssssssw675-code/fast-royals/releases/download/v0.14.0/FastRoyals-x86_64.AppImage",
-    "size": 76061176,
-    "sha256": "421cb2aca452754970b89a5dbbe8b87ce0a0a7c9dc370a01efd9a246caf92417",
-    "signature": "BWA86dupSpxiTfr9BOoTYpmQNsqV7qCLhSnzRSYMY/WweoFjLPk8+eVB+cK9LCm6rkLBosB1Ac95zBLjUE86qyAd7DhBoNPlO4hYeU689MkciSD3I8+4VgbRnYGzSpPi6IVclcR+wSBNwa5qt8VUVyJuKxYnR2gJZAwgm37izqhV7n7x1yNEp49rdQ9reTRHsa1pN0nVaTTxRbEX/hJ4XBi5kRKeXgZ0jqknDAbF6t4mGuX9sQ4cpNbISXqEaSDxSn/BPpYlDaHsnUeydpQj89qIQZz6jCjUBhx0Zm0afxdPyfig1auPbhrUoSm9qL25Bk2U374w0IVVCtasOdocUxwvqL8U/RieAxakKpQuGn7hnu9gNSWH/AiL0I6JKqrmW/yR4uXy6wZMOLTd87qbx3V74Ra0ALjXeeYsg5KNvTbh/8m9rgc2X8FbQXvkHbG/jOkmmrkk0C3KU77JbyduSp/noSqcaUREsoN/sBbLdJB2sGYgaPZY77XFkqo7WXHw"
+    "url": "https://github.com/ssssssw675-code/fast-royals/releases/download/v0.15.0/FastRoyals-x86_64.AppImage",
+    "size": 76139000,
+    "sha256": "8f706eff5663b6ddb21d65f28a3e93496552ece6e73a3637f777ec54c02bb3ac",
+    "signature": "O5exjkTZpj06/rLgr6upIQh6HneME6U1H08LKEGmR3DI2Catw4BH9T9j1Q9BvA27EpRQQ+tBelIIoW9/1V8mE6wiiWnZTJMzXuYi3af7Ek31vNw1Uzch8pAwyY7etz+VIuh+nC78bjuq2uxRBFttKvvNOjEyNhWihJX/UePeaJYyg3tJ7mCaHtJ7tXbuYkgmaIP3oXFOe+KsWIU01ZhIIzf7YevaCam8LKcLnuRwR7JsmtXyYhCixsoQMcL2iHY7qQ117Pf1NO9LSBYdWwswUtYkOyeiVJLBgzCSQVQsJDvgtszGeaJfxWZE+0/BQY1oFIQQNRJt7jFZxfQwPD1jO2V8FWGq+wb1/NY/wz4I27EyFtm2ZU/uVlxaXXDka7sXavJBFM0gjoF82jDviMh8mycropltAChp3SgYF0GI9FxBgAzi4+I4XEw/iG9T+UZEIbQx0gX50dotckHhp/o/2rk9YnF8BqMItS/ZPSt50MeRXe5cZ0C44mai+Yyqw7ur"
   },
   "android": {
-    "url": "https://github.com/ssssssw675-code/fast-royals/releases/download/v0.14.0/FastRoyals.apk",
-    "size": 103855831,
-    "sha256": "d4885ac6778ac746ee299454683458db1e8753676acef929ef3047afb8087c92",
-    "signature": "H7vl1oPvQTA5pp/Av0EkpPJDUhc59H+FVhs9hS80Af2p8fiWZnFeEaJ7CYxtmSiAHZ1gYASN/eR59OOfp5mtLiiBLatiBMkQiT7G80Xoi9yd8YC3Mm0lbuHuTvnnlnow6Y2aeCudXc2XDEA3oLzYiiyAaJptS3VX8VKCLcECOoLCUHbAyUAKjxWDgvXbIiREVn2+geOifrBOCXYJpdCL8y+r5YcF+84+Rt4ebC2Id4ORzZkfaa54q/uxF/WqfTZs5R+nOSlDb+ocj3y/a2dvJx/I7QqbWjMtDt1iKLC16/ZgJTh3wpzo5FPnQ+h1e3PW4447zKoqnxNgIPb3fh3qoUoljlLf4SPMdqZFaEiKu1h4KRt/I2mrVOOpJPoRls/EE1PRgpPJwQWK9z3eLM/azNhwckdKtuDU7CBegw28vo2VpxcDLqMTATv5X2rqZRk7magTVrOYrwW+0y8YmSLNhlrrpONn9kHlEPmcj9puJ/CGGzV2SGBiSON1GuM8/e3W"
+    "url": "https://github.com/ssssssw675-code/fast-royals/releases/download/v0.15.0/FastRoyals.apk",
+    "size": 104119947,
+    "sha256": "cc72170732a3b97d24ba79c3238b0bfabd7ec3a80e320eb7b97720e3785c029f",
+    "signature": "aIUbu+9a9JviqIK585vbT0Lle70PgVm/J/yLfEAJ3MOKqPOobVLyHlJQ82LMy5eOL2s7Cc8BAyAnlT28MQdlZsmBO4W6py9NhU+62g7hFnGJmJmQy/TVZIj8jYfdcG6TswaWCWP4h4It8aqfxyBs+OfV/vEj9Kz8oBRmvO47OmcmTVHFbht/s/NNgFV927/YP7pu2wYqv1vVQVUaAniyiVLhG+wBOEMD18iulFeOe7qJy4TRDVaXVEpLOPK5pjn/nORHpiab8bCsG4VSCcZLLOJjLFs73aSSLbJQahXZBoXQWpb+QgW4XqtpJFsAhYoKjtj5GyAGJ4baR0dn57MWlYpAef1vxxD1c4OgA1n4AEa5snpAag5zApyotLO22nmYi7/GuJ1Vbck0r4XosBiSY1q4y8hDSJDQYd02LMJ8Z6QFXVuoyFPrVWWYlp3q3A9xk9il//qRixGf/ZLFzkQHXTxkp2IPnTFxHJsUoFLBNVrKEHa23oRygT0YsRrKGNaP"
   }
 }
