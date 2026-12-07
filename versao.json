@@ -1,23 +1,23 @@
 {
-  "version": "0.15.0",
-  "versionCode": 15,
+  "version": "0.16.0",
+  "versionCode": 16,
   "minimumVersionCode": 1,
   "forceUpdate": true,
   "maintenance": false,
   "serverHost": "dismissed-rey.tun.ply.gg",
   "serverPort": 39260,
-  "downloadUrl": "https://github.com/ssssssw675-code/fast-royals/releases/tag/v0.15.0",
-  "changelog": "Granada de explosão (tecla G) e granada de gelo nova\nJipe atravessa rios e lagoas; atropelado sai voando\nCorreio maior: veja o item antes de resgatar\nTela de fim de partida, placar e controles novos\nCorrida com braços melhores; deitar e levantar levam tempo\nEstradas lisas e jipe menos resistente\nBots fogem de jipes; ranqueada com mais risco nas patentes altas",
+  "downloadUrl": "https://github.com/ssssssw675-code/fast-royals/releases/tag/v0.16.0",
+  "changelog": "Atualização 0.16.0",
   "linux": {
-    "url": "https://github.com/ssssssw675-code/fast-royals/releases/download/v0.15.0/FastRoyals-x86_64.AppImage",
-    "size": 76139000,
-    "sha256": "8f706eff5663b6ddb21d65f28a3e93496552ece6e73a3637f777ec54c02bb3ac",
-    "signature": "O5exjkTZpj06/rLgr6upIQh6HneME6U1H08LKEGmR3DI2Catw4BH9T9j1Q9BvA27EpRQQ+tBelIIoW9/1V8mE6wiiWnZTJMzXuYi3af7Ek31vNw1Uzch8pAwyY7etz+VIuh+nC78bjuq2uxRBFttKvvNOjEyNhWihJX/UePeaJYyg3tJ7mCaHtJ7tXbuYkgmaIP3oXFOe+KsWIU01ZhIIzf7YevaCam8LKcLnuRwR7JsmtXyYhCixsoQMcL2iHY7qQ117Pf1NO9LSBYdWwswUtYkOyeiVJLBgzCSQVQsJDvgtszGeaJfxWZE+0/BQY1oFIQQNRJt7jFZxfQwPD1jO2V8FWGq+wb1/NY/wz4I27EyFtm2ZU/uVlxaXXDka7sXavJBFM0gjoF82jDviMh8mycropltAChp3SgYF0GI9FxBgAzi4+I4XEw/iG9T+UZEIbQx0gX50dotckHhp/o/2rk9YnF8BqMItS/ZPSt50MeRXe5cZ0C44mai+Yyqw7ur"
+    "url": "https://github.com/ssssssw675-code/fast-royals/releases/download/v0.16.0/FastRoyals-x86_64.AppImage",
+    "size": 80235000,
+    "sha256": "9c188fbc859f21e9369cd0f74fabc3ba550d8791a2e9d88529f8322b71f81c81",
+    "signature": "Rw0230ELWUDRq1SJVtXgMyJBza90svJ+QXUAfA7fTGbBkIw5KPYzZvpMpbUSRLf6Inzxs5Z8K8mQDAbC8Yz7Vkqv/8mo4MW2MG/SsEtjzlMF5AlUXPguJ+B7gqYZd8A26g/XZnvG/Wdm1A68eVVIkvGng0DxnorMcIl+nOvVIlcqvmKtH727WZ7KHk2wTTA5QwGpiAPr8ewjvCYSpKivCf3+Ehiz3sg7aZe0tl9pnVzKpor/6lAIQHItHMUN0gap9Uvww8WARp5t+dMION1eVV1c9ghmzYJemkxnoc8kO3gwUQLBTUTChpgN+kJMwv1Vh+Vo6oUKW0Hn6fVN7B5kCuhyxyTJEQm90fSUIRb8EyHOyJVT9bdyd8VYvnEV54nklepinV+aoJKs+JESPhdVy4eAh6iNnoDkUc6stJdcGPrS1Xep6ARbXUUIhaqp8dr/wW9nue9OgTVeu2uktFUh5yQXm/jVzzPS5Fy6TtstlkijxWFbn7mH1uiVEjsdJUPU"
   },
   "android": {
-    "url": "https://github.com/ssssssw675-code/fast-royals/releases/download/v0.15.0/FastRoyals.apk",
-    "size": 104119947,
-    "sha256": "cc72170732a3b97d24ba79c3238b0bfabd7ec3a80e320eb7b97720e3785c029f",
-    "signature": "aIUbu+9a9JviqIK585vbT0Lle70PgVm/J/yLfEAJ3MOKqPOobVLyHlJQ82LMy5eOL2s7Cc8BAyAnlT28MQdlZsmBO4W6py9NhU+62g7hFnGJmJmQy/TVZIj8jYfdcG6TswaWCWP4h4It8aqfxyBs+OfV/vEj9Kz8oBRmvO47OmcmTVHFbht/s/NNgFV927/YP7pu2wYqv1vVQVUaAniyiVLhG+wBOEMD18iulFeOe7qJy4TRDVaXVEpLOPK5pjn/nORHpiab8bCsG4VSCcZLLOJjLFs73aSSLbJQahXZBoXQWpb+QgW4XqtpJFsAhYoKjtj5GyAGJ4baR0dn57MWlYpAef1vxxD1c4OgA1n4AEa5snpAag5zApyotLO22nmYi7/GuJ1Vbck0r4XosBiSY1q4y8hDSJDQYd02LMJ8Z6QFXVuoyFPrVWWYlp3q3A9xk9il//qRixGf/ZLFzkQHXTxkp2IPnTFxHJsUoFLBNVrKEHa23oRygT0YsRrKGNaP"
+    "url": "https://github.com/ssssssw675-code/fast-royals/releases/download/v0.16.0/FastRoyals.apk",
+    "size": 110392851,
+    "sha256": "03493c05ac99e0b7cef5009ea4ff9a055994503f3d8a496a629b4f9c1b81011f",
+    "signature": "huaN4w502PSF4zu641BNczWRYPKCtKtavD4xMu19nEY1bACwihsMMlw5opk/8Bixfyx+6orwt5v9/5RQ2jRdMeYUN/Z282p/4Pmbx0XLvRAJdJ/i00G6xSTYRz0AUPcyq2/Xg9OwLm+hBOTmwENoSH3Vh36vf+Y+iijE/ut2upR+BwKlEv2EXOviWtpXb9tsv2EyTA0/5PXp474QNY3I5y/Z503tMJwE4R+wOFVGynCmg3ITkgAT/BexvWUSdEazYGGkfsLoPN8+AfjcAzP/bXth2Se0MiRmv86KU3VxQuB3aJ08MytmscBhqsQFh21iVjB/9eLz+6hatK2uhHeNYH+3B5JcDv3WEu4mWcgwskaV9OwMtwVZwDLMEjUxqSNH9B7RWNWGHDek0pbD3A+TcSy/AeS2AwBcl4jLPn5E5iDIPoC0SaqhvvBT1EO79nuBmQT55QvDWrqJTGRMHNh130FFpKlwmwfZyg9FG46/rW+K4af3oB4dkCSr6dilxxao"
   }
 }
