@@ -1,23 +1,23 @@
 {
-  "version": "0.16.0",
-  "versionCode": 16,
+  "version": "0.17.0",
+  "versionCode": 17,
   "minimumVersionCode": 1,
   "forceUpdate": true,
   "maintenance": false,
   "serverHost": "dismissed-rey.tun.ply.gg",
   "serverPort": 39260,
-  "downloadUrl": "https://github.com/ssssssw675-code/fast-royals/releases/tag/v0.16.0",
-  "changelog": "Atualização 0.16.0",
+  "downloadUrl": "https://github.com/ssssssw675-code/fast-royals/releases/tag/v0.17.0",
+  "changelog": "Miras 2x e 4x no estilo da luneta da sniper, sem escurecer a tela\nAvisos de suprimentos e da estação de retorno aparecem inteiros\nNomes das teclas sem cortar na tela de controles\nMenos alarmes falsos de vida no anti-cheat",
   "linux": {
-    "url": "https://github.com/ssssssw675-code/fast-royals/releases/download/v0.16.0/FastRoyals-x86_64.AppImage",
-    "size": 80235000,
-    "sha256": "9c188fbc859f21e9369cd0f74fabc3ba550d8791a2e9d88529f8322b71f81c81",
-    "signature": "Rw0230ELWUDRq1SJVtXgMyJBza90svJ+QXUAfA7fTGbBkIw5KPYzZvpMpbUSRLf6Inzxs5Z8K8mQDAbC8Yz7Vkqv/8mo4MW2MG/SsEtjzlMF5AlUXPguJ+B7gqYZd8A26g/XZnvG/Wdm1A68eVVIkvGng0DxnorMcIl+nOvVIlcqvmKtH727WZ7KHk2wTTA5QwGpiAPr8ewjvCYSpKivCf3+Ehiz3sg7aZe0tl9pnVzKpor/6lAIQHItHMUN0gap9Uvww8WARp5t+dMION1eVV1c9ghmzYJemkxnoc8kO3gwUQLBTUTChpgN+kJMwv1Vh+Vo6oUKW0Hn6fVN7B5kCuhyxyTJEQm90fSUIRb8EyHOyJVT9bdyd8VYvnEV54nklepinV+aoJKs+JESPhdVy4eAh6iNnoDkUc6stJdcGPrS1Xep6ARbXUUIhaqp8dr/wW9nue9OgTVeu2uktFUh5yQXm/jVzzPS5Fy6TtstlkijxWFbn7mH1uiVEjsdJUPU"
+    "url": "https://github.com/ssssssw675-code/fast-royals/releases/download/v0.17.0/FastRoyals-x86_64.AppImage",
+    "size": 80292344,
+    "sha256": "dacd9930a065ced56d5bc3e43d5bb7d9adff334097e58a181456e62788d13736",
+    "signature": "MQyUWZMZs8czR9v+SIpX07k1C93NvgsGr6aFTMjLdC43fnjnkOo+7uxOCwz88dQDX+aQxYTM4YTSZ8o8ZYS/iyuShr9wLRewLQMej4+xz0dZGl4tcftkBRxrcf3YUPSNB/sEEBIqeQtD2Itn2FqPPk07TDgXHSY5dnJvSxoAjXogt9XQ4P7J5eR7nvjELqMTlbRy5vSWUh8MnaIlHLhwdo+XqtCIfJ9ttzaYeQrzYvvzK7cqPgPzO4Ck9LVccDuOKO9d3lBHCjnL3Og+xJyhZfgHUyEejVMcDJTka3Escaf3iEV29uyB3cuhmVHfV/I0W168+DWDW+1eqor4KpXYMXj+8NI2bfhFwDq9wDi/1yeMekwPKVqVTmLo1KEjVEnSnUbJW0Gk02ZGJZZwVlzoM5oVczVhG3WOllGq6HNiFvV3T9LZ5sknDvhdp6ccKVCCycx4L6zdEM+PKfZfPCsixlNBhLkg2sakRal4k7dpZGUo6CtSmu9HKvK0q2kCWrYB"
   },
   "android": {
-    "url": "https://github.com/ssssssw675-code/fast-royals/releases/download/v0.16.0/FastRoyals.apk",
-    "size": 110392851,
-    "sha256": "03493c05ac99e0b7cef5009ea4ff9a055994503f3d8a496a629b4f9c1b81011f",
-    "signature": "huaN4w502PSF4zu641BNczWRYPKCtKtavD4xMu19nEY1bACwihsMMlw5opk/8Bixfyx+6orwt5v9/5RQ2jRdMeYUN/Z282p/4Pmbx0XLvRAJdJ/i00G6xSTYRz0AUPcyq2/Xg9OwLm+hBOTmwENoSH3Vh36vf+Y+iijE/ut2upR+BwKlEv2EXOviWtpXb9tsv2EyTA0/5PXp474QNY3I5y/Z503tMJwE4R+wOFVGynCmg3ITkgAT/BexvWUSdEazYGGkfsLoPN8+AfjcAzP/bXth2Se0MiRmv86KU3VxQuB3aJ08MytmscBhqsQFh21iVjB/9eLz+6hatK2uhHeNYH+3B5JcDv3WEu4mWcgwskaV9OwMtwVZwDLMEjUxqSNH9B7RWNWGHDek0pbD3A+TcSy/AeS2AwBcl4jLPn5E5iDIPoC0SaqhvvBT1EO79nuBmQT55QvDWrqJTGRMHNh130FFpKlwmwfZyg9FG46/rW+K4af3oB4dkCSr6dilxxao"
+    "url": "https://github.com/ssssssw675-code/fast-royals/releases/download/v0.17.0/FastRoyals.apk",
+    "size": 110483931,
+    "sha256": "3e579eacfa3db0e39e6271b7ba3c61227062c179998e6b7b37a02851d4783cd3",
+    "signature": "DqQIlQdGp0osxTwFpkE0n/aBuqcTlupgBNNCD84oPlgrJ54nHOg4LN3J0Yh44RBc+0YKn892nX5i90DMPOLP0XfGaMpEv4p01Nr0mDbjR3gldE4/Wrej74GN1unMRBVM4kmBEkzr8JqaY6QAMpLfp8TLVwnSqLPChI8c3zqaRsk+YqonAky/TmwzhtHGmrVdfLFrY3eRuc1yu+1kH/13EozHs28XHjARYkJ3b+udTkc9Nr4Ao+xa9J9inDnjBgd6uZk9wJVHDIFEH6fVWptBZb7wyN0XUZ/IKD325ncsOtgy7jyLcYQy8V1bCh7LktbrIsDvQhThMh+3TPlA15L2RpLtQlXylvoxkX84p6FK2UWkC64/i3+sJOE+wFpPcvb4BlUJQynetEUNxa36aD/PkXv+6pk/hRtAYv8SqrR3gXUvgg4tBJPHCQJ4hCwn6+AVIt+VUAByb3hA2a+MvanPUsDK+qk2lX85eXJ8ml7K50bs/Ho1wySpN6EyO/8ZO3ZU"
   }
 }
