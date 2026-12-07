@@ -1,23 +1,23 @@
 {
-  "version": "0.13.0",
-  "versionCode": 13,
+  "version": "0.14.0",
+  "versionCode": 14,
   "minimumVersionCode": 1,
   "forceUpdate": true,
   "maintenance": false,
   "serverHost": "dismissed-rey.tun.ply.gg",
   "serverPort": 39260,
-  "downloadUrl": "https://github.com/ssssssw675-code/fast-royals/releases/tag/v0.13.0",
-  "changelog": "Tela nova para escolher o modo, em um quadro só em cima do JOGAR\nBotão para escolher Solo, Duo, Trio ou Squad\nSalas personalizadas agora ficam na tela de modos\nConvite de equipe menor, sem travar o lobby, e botão para sair da equipe\nCom arma na mão você anda e corre um pouco mais devagar\nEm grupo, só o líder escolhe o modo",
+  "downloadUrl": "https://github.com/ssssssw675-code/fast-royals/releases/tag/v0.14.0",
+  "changelog": "Jipes no Battle Royale: 5 por partida, para a equipe toda\n6 mapas novos no Royal Clash, sorteados a cada partida\nMarque inimigos, itens e lugares para a sua equipe\nTela de MVP com o placar no fim do Royal Clash\nPing na tela durante a partida\nAnimação de corrida melhorada",
   "linux": {
-    "url": "https://github.com/ssssssw675-code/fast-royals/releases/download/v0.13.0/FastRoyals-x86_64.AppImage",
-    "size": 75921912,
-    "sha256": "31fdc62f87beecd2bc9bd5d26723de4d79746e71021af300ad44937f62d6d444",
-    "signature": "kxQYpGOdJps953KGGOFWRw9t7+jnECgMXH7OZKucPcU0v9ULy76a8KjzXqodzyP8gsjpJyMfM8sa85pwsbHNLGiEGvliUd9RVEOr8E8nWc2RLtJfyrTsjFs6B5S+k1UFUFmZ6FbauldQDGY9wvzWvnCqjUJYOxhwmJiAdo0Z491qBH1GXtg21Hv58yMoWNSihmNY0rWPQHF3US+kOHddTe0BKJzAf2Ssu4QT5VyHpskZP986bnYH6HInRqDqms+R7WK+L1C443F0kbMqciLIwqNSQjdcLTATIY+QW90cm0sQTDNmrtBDSjF9IJaHeOO/qQiYLA8BAmAJCzVU98ZfxMoYCk0PRjLw5VMZ0UnUBesDDNtfSt9WCuP0Ug3xdcAfzmm+EWBPxxFEwgoCCg1iuQyAxm2OribugzHrtCSI/OgPiiSFmXXzqlAZqeScUiMU+mL7RIb288J1WjT0jD5srUM3vyVspPPBGO+PEENgzGRfmZpyBqt+zpKC4APy69to"
+    "url": "https://github.com/ssssssw675-code/fast-royals/releases/download/v0.14.0/FastRoyals-x86_64.AppImage",
+    "size": 76061176,
+    "sha256": "421cb2aca452754970b89a5dbbe8b87ce0a0a7c9dc370a01efd9a246caf92417",
+    "signature": "BWA86dupSpxiTfr9BOoTYpmQNsqV7qCLhSnzRSYMY/WweoFjLPk8+eVB+cK9LCm6rkLBosB1Ac95zBLjUE86qyAd7DhBoNPlO4hYeU689MkciSD3I8+4VgbRnYGzSpPi6IVclcR+wSBNwa5qt8VUVyJuKxYnR2gJZAwgm37izqhV7n7x1yNEp49rdQ9reTRHsa1pN0nVaTTxRbEX/hJ4XBi5kRKeXgZ0jqknDAbF6t4mGuX9sQ4cpNbISXqEaSDxSn/BPpYlDaHsnUeydpQj89qIQZz6jCjUBhx0Zm0afxdPyfig1auPbhrUoSm9qL25Bk2U374w0IVVCtasOdocUxwvqL8U/RieAxakKpQuGn7hnu9gNSWH/AiL0I6JKqrmW/yR4uXy6wZMOLTd87qbx3V74Ra0ALjXeeYsg5KNvTbh/8m9rgc2X8FbQXvkHbG/jOkmmrkk0C3KU77JbyduSp/noSqcaUREsoN/sBbLdJB2sGYgaPZY77XFkqo7WXHw"
   },
   "android": {
-    "url": "https://github.com/ssssssw675-code/fast-royals/releases/download/v0.13.0/FastRoyals.apk",
-    "size": 103554769,
-    "sha256": "2d18c13df3d8c7ab34a58daccad5f66e66adf05109808846f25fe1f33ea8593c",
-    "signature": "LSi8D+O5qZPMTzoxVDW4x7CBWmjChJi59QUKL3Ngs5AECE7TfOtf/yM2ePqzY36Zyz+pxs7aLH0E4cNV3u55LW8KIuZ4F8zskoycZvpIsOBfDYdvRIjxuhtD/FHxoviOpEr97MIuS+W3J823dEakKy996Jg7rZYyAfEZ4ASCTWAWaL3MNfzhNnneiTUSNJLzzjWNnKxstP7bvRKOYYKx7eB4QGwGbjO1cK4KHM5hx3gBV/y64UTGJynZu8bI7rYAyXVtRP/6VbXecrxi3w7y0Sg/dZLQlq950IdSCJk/pgkkbSzm0bpz4jlyVcjYOvshL3mVXVfXfamvjRQVzv2Qbe1bSeWaRd6Ew7hdSUYWix8rxh+II5ejd4qFUjOprxt52IFSfTzgNaK+JHaJU7y27gdTsQjMY0/2BQajZeyXYox5djpvkx7V4gLBYzEXJPUqYozGjsiHJi6sUQKXof6OSzriG4rwXAWKdg0C+BBZ7mJswn8Yahs84q0vaMh4ORwj"
+    "url": "https://github.com/ssssssw675-code/fast-royals/releases/download/v0.14.0/FastRoyals.apk",
+    "size": 103855831,
+    "sha256": "d4885ac6778ac746ee299454683458db1e8753676acef929ef3047afb8087c92",
+    "signature": "H7vl1oPvQTA5pp/Av0EkpPJDUhc59H+FVhs9hS80Af2p8fiWZnFeEaJ7CYxtmSiAHZ1gYASN/eR59OOfp5mtLiiBLatiBMkQiT7G80Xoi9yd8YC3Mm0lbuHuTvnnlnow6Y2aeCudXc2XDEA3oLzYiiyAaJptS3VX8VKCLcECOoLCUHbAyUAKjxWDgvXbIiREVn2+geOifrBOCXYJpdCL8y+r5YcF+84+Rt4ebC2Id4ORzZkfaa54q/uxF/WqfTZs5R+nOSlDb+ocj3y/a2dvJx/I7QqbWjMtDt1iKLC16/ZgJTh3wpzo5FPnQ+h1e3PW4447zKoqnxNgIPb3fh3qoUoljlLf4SPMdqZFaEiKu1h4KRt/I2mrVOOpJPoRls/EE1PRgpPJwQWK9z3eLM/azNhwckdKtuDU7CBegw28vo2VpxcDLqMTATv5X2rqZRk7magTVrOYrwW+0y8YmSLNhlrrpONn9kHlEPmcj9puJ/CGGzV2SGBiSON1GuM8/e3W"
   }
 }
